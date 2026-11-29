@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:38:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:48:02 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：2026年11月29日（Sun）テック巨頭の法廷闘争とAIモデルの現場摩擦</title>
+      <description>2026年11月29日号。OpenAIによるAppleへの反訴とプラットフォーム覇権争い、Anthropicの「業務サボタージュ」疑惑の技術的背景、Sakana AIの国内産業戦略やHubSpotのSaaS評価まで深く読み解きます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-29.mp3" length="7988876" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-29.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 11:46:23 +0900</pubDate>
+      <itunes:duration>11:05</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年11月28日（Sat）米対中規制と東南アジア供給停止、そして生成AI検索時代の新ビジネス</title>
       <description>Nvidiaの東南アジア向けサーバー出荷一時停止が示唆する地政学リスクと、インドで台頭するGEO（生成エンジン最適化）や対話型AI広告の新潮流について、技術と産業の両面から深く掘り下げます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-16.mp3</guid>
       <pubDate>Mon, 16 Nov 2026 10:29:03 +0900</pubDate>
       <itunes:duration>09:22</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年11月15日（Sun）ジェンスン・フアン氏辞任の波紋とAIエコシステムの地殻変動</title>
-      <description>Nvidiaのジェンスン・フアンCEO退任が世界とスタートアップ投資に与える衝撃を深掘り。HubSpotの創業者復帰やLangChainの30億ドル評価など、AI産業の再編期を読み解きます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-15.mp3" length="5341868" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-15.mp3</guid>
-      <pubDate>Sun, 15 Nov 2026 10:28:29 +0900</pubDate>
-      <itunes:duration>07:25</itunes:duration>
     </item>
   </channel>
 </rss>
