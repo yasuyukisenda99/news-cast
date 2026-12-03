@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:08:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:24:05 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便 2026年12月04日（Fri）: AIインフラのガバナンスと検索から生成AIへの流入シフト</title>
+      <description>Nvidiaのサプライチェーン統制と上院公聴会の波紋、そしてGoogle検索を超えてChatGPTが顧客獲得経路の首位に立ったOtterlyAIの事例など、AI基盤と市場の最新動向を深掘り解説します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-04.mp3" length="5778476" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-04.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:22:49 +0900</pubDate>
+      <itunes:duration>08:01</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月03日（Thu）オンプレミスへ向かうフロンティアモデルと現場のリアル</title>
       <description>AWSによるClaudeのオンプレ提供やSonar CEOが語るAI開発工場の現実から、エージェント普及期におけるインフラ主権と人間の文脈付与の重要性を議論します。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-20.mp3</guid>
       <pubDate>Fri, 20 Nov 2026 11:47:50 +0900</pubDate>
       <itunes:duration>07:14</itunes:duration>
-    </item>
-    <item>
-      <title>2026年11月19日（Thu）ジェンスン・ファン電撃退任の波紋とAnthropic上場が示すAI新時代</title>
-      <description>2026年11月19日、Nvidiaトップ交代を巡るイーロン・マスクら業界リーダーの反応や、評価額1.5兆ドルに達したAnthropicのIPO、マイクロソフトの構造改革まで、AI産業の激動を研究者と記者の視点で深掘りします。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-19.mp3" length="6374348" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-19.mp3</guid>
-      <pubDate>Thu, 19 Nov 2026 11:58:02 +0900</pubDate>
-      <itunes:duration>08:51</itunes:duration>
     </item>
   </channel>
 </rss>
