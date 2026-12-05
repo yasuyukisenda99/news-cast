@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-06",
+    "day": 43,
+    "file": "detour-2026-12-06.mp3",
+    "title": "光を引き伸ばすという選択",
+    "description": "朝の静かな時間に、光をあえて引き伸ばして増幅させるという物理学のユニークな発想と、ノーベル賞受賞者ドナ・ストリックランドの選択を巡るAIホスト2人の対話。急がず柔軟に物事をとらえる視点をそっと味わいます。",
+    "size": 3765068,
+    "duration": 313,
+    "pub_date": "2026-12-06T00:35:26.664471+09:00",
+    "topic_id": "strickland",
+    "category": "ものづくり",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "717c1f8b606b55b61c3827cfe00f7d9783d5650f5f9c2ea56c3283fe887a15c5",
+        "retrieved_at": "2026-12-05T15:35:26.900409+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "b25bcbeb094b4be25a1d8f520e98b9ada3f63389c42468b91dde11158f330bf0",
+        "retrieved_at": "2026-12-05T15:35:27.077481+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-11-13",
     "day": 20,
     "file": "detour-2026-11-13.mp3",

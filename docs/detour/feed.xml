@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 13 Nov 2026 12:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:37:11 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>光を引き伸ばすという選択</title>
+      <description>朝の静かな時間に、光をあえて引き伸ばして増幅させるという物理学のユニークな発想と、ノーベル賞受賞者ドナ・ストリックランドの選択を巡るAIホスト2人の対話。急がず柔軟に物事をとらえる視点をそっと味わいます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-06.mp3" length="3765068" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-06.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 00:35:26 +0900</pubDate>
+      <itunes:duration>05:13</itunes:duration>
+    </item>
     <item>
       <title>暦の言葉を読み解く朝の寄り道</title>
       <description>暦に刻まれた「二十四節気」や「こよみ」の語源を通じ、昔の人々が自然の移ろいや太陽・月の動きをどのように読み取っていたのかをAIホストの二人が語り合います。数字で追う日常から離れ、季節の気配を感じ取る時間の楽しさを掘り下げます。</description>

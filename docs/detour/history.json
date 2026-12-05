@@ -1,0 +1,287 @@
+[
+  {
+    "date": "2026-12-06",
+    "topic_id": "strickland",
+    "category": "ものづくり",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "717c1f8b606b55b61c3827cfe00f7d9783d5650f5f9c2ea56c3283fe887a15c5",
+        "retrieved_at": "2026-12-05T15:35:26.900409+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "b25bcbeb094b4be25a1d8f520e98b9ada3f63389c42468b91dde11158f330bf0",
+        "retrieved_at": "2026-12-05T15:35:27.077481+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "topic_id": "sekki",
+    "category": "暮らし",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/二十四節気",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "21b29a250b29cd2675ada0a0064f24a774a19aeb9cf48246fa1c56c747505e15",
+        "retrieved_at": "2026-11-13T11:57:51.019485+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/暦",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "cfb6419a9bc7009fccea8c5a7b258564dc271e66869820b1e35e66195d0c531a",
+        "retrieved_at": "2026-11-13T11:57:51.220583+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "topic_id": "shuwa",
+    "category": "ことば",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/日本手話",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "5d850f2228b1df519428e8f5584f1abbc5031ab4c20d3c0e275398bd2211b29f",
+        "retrieved_at": "2026-11-12T12:09:38.519431+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/手話",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "399367fde96a30654e3252513a4bf4c17352ae3edbc6169b1cfd881b3e539feb",
+        "retrieved_at": "2026-11-12T12:09:38.722437+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "topic_id": "aso",
+    "category": "土地",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/阿蘇山",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "d3291825f4306122bbf6929cbfec9f8a5902521523a5df02945af1597f6137f6",
+        "retrieved_at": "2026-11-10T15:17:32.982705+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/カルデラ",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "88f6ef637009ea751e3eb7d719024c3796c22d1a6190cb984b77b509414a795b",
+        "retrieved_at": "2026-11-10T15:17:33.124224+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "topic_id": "humboldt",
+    "category": "人物",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+        "publisher": "Wikipedia (English)",
+        "sha256": "60c33c81524355bd98c5dc0ff7b6cf9db7fc0b5a5d184939f55d42b4f00e994e",
+        "retrieved_at": "2026-11-09T15:13:03.560538+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Biogeography",
+        "publisher": "Wikipedia (English)",
+        "sha256": "e02caa2b914fc676f63c02fcc95ce440ad4f0b476caeed8314e5ca47a789d684",
+        "retrieved_at": "2026-11-09T15:13:03.788145+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "topic_id": "bardeen",
+    "category": "ものづくり",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/1972/bardeen/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "4053c2076322eb56c471b02f385ec79fa9ac6c1ebc2a09959e835e6a4f46d933",
+        "retrieved_at": "2026-11-09T12:12:07.457996+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/1972/bardeen/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "b3efc4a6a85e6beb4acbc0963358e7a21427e355b163d2dbdb11ebccdf1c6420",
+        "retrieved_at": "2026-11-09T12:12:08.169262+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "topic_id": "shimomura",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2008/shimomura/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "a05d3368ffd179f082fc5eb4355f8d21d88ca2f1a611d4b56f63a683b9401ff8",
+        "retrieved_at": "2026-11-07T10:53:24.205281+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2008/shimomura/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "3b25654c3f5a25e6c1820395241f6ab7f82db4f6ee99d856de1a191f2c381019",
+        "retrieved_at": "2026-11-07T10:53:25.056026+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "topic_id": "curie",
+    "category": "発見",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "d283fd9028fd6279c788a3b521eadd6446f148997ff0ae5ae700c0c7e746cbd7",
+        "retrieved_at": "2026-11-06T11:47:07.052509+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "26202a3dd228136d922d3c57a3daba012ba2f2e6b59a2f48cf80a437f6a3d3d1",
+        "retrieved_at": "2026-11-06T11:47:07.182949+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "topic_id": "morrison",
+    "category": "ことば",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "c87c4ad948bc880fe1add78c948b37e801eb4ad5cc435cc9c565a3fb0db532ef",
+        "retrieved_at": "2026-11-05T11:50:56.170478+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "15a6ddc9173b8edcc9217d67a739506b066e880d9a2ce12944b0fd567ff384b9",
+        "retrieved_at": "2026-11-05T11:50:56.380018+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "topic_id": "frisch",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/1973/frisch/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "ea458771331deba9bc8dc6301a1898e9d627d3dc988a9e136ceea1ae4ec3a584",
+        "retrieved_at": "2026-11-04T11:50:55.205205+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/1973/frisch/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "d38c50fddcec47c43e99e3d2a7f90dd43d388bd6a7789b85888f02f3721a5c0e",
+        "retrieved_at": "2026-11-04T11:50:56.332531+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "topic_id": "ostrom",
+    "category": "暮らし",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "1ae08be7655a28b2f5c7d12ade2b7d73acfa25459d9139afb1cac83cdffbb86b",
+        "retrieved_at": "2026-11-03T08:01:43.961678+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "03f4f610c46e927ad3b0683e979f265ec734ab798c270680d83a5e3eb8bae524",
+        "retrieved_at": "2026-11-03T08:01:44.734465+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "topic_id": "yamanaka",
+    "category": "発見",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/2012/yamanaka/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "ede1ed05f4a55f7ef94240b2ac9dee62a6ca5b368b0b53ede6063de61d01a70a",
+        "retrieved_at": "2026-11-01T23:21:24.074656+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/2012/yamanaka/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "e8019844036ace4770c48f8a2f6445b54c2b5d24a797423c46aee7b0875116b2",
+        "retrieved_at": "2026-11-01T23:21:25.087506+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "topic_id": "mcclintock",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "218811394d222b57ad1b6e8e936e3489e21e65c030719feb86ade938673e042c",
+        "retrieved_at": "2026-11-01T11:45:58.684277+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/1983/mcclintock/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "759f84bb2b9bb4fe53507b2adb1196afaeadd0fd48836f31dfa64094431d4a03",
+        "retrieved_at": "2026-11-01T11:45:58.885990+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "topic_id": "maathai",
+    "category": "暮らし",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "c44717bae20ad836d3fc3caf9f8183d14f386ecd241002a016886535dfc891b0",
+        "retrieved_at": "2026-10-31T10:10:45.537404+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "b45d2d98357040d9edc159a7c87a1230b59fa9d15cb2d73069063aa115a4fd3d",
+        "retrieved_at": "2026-10-31T10:10:45.731722+00:00"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "topic_id": "tu",
+    "category": "発見",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "fae99471dd466fa72dafb97894ae6ef1bd87fae38f4923d01fa7b6aed2badb4e",
+        "retrieved_at": "2026-10-25T06:04:35.731297+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "0e4fc23904683c523d81eb6c23571cb58f623153c90a2497c9f547555e390cde",
+        "retrieved_at": "2026-10-25T06:04:35.883564+00:00"
+      }
+    ]
+  }
+]
