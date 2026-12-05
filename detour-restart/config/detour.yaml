@@ -1,0 +1,59 @@
+podcast:
+  title: 朝の寄り道（仮）
+  description: ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。
+  author: news-cast bot
+  base_url: https://yasuyukisenda99.github.io/news-cast/detour
+  language: ja
+  episode_minutes: 7
+  # ページとRSSに並べる本数。これを超えた回の音声は削除する（題材の履歴は残る）
+  keep_episodes: 60
+  # docs/detour/ 直下に置いたサムネイル
+  image: cover-detour.jpg
+experiment:
+  # 空欄では自動生成しない。Actions変数 DETOUR_START_DATE でも指定可能。
+  start_date: null
+  # 目安（外れても公開する。ログに注意が出るだけ）
+  min_seconds: 330
+  max_seconds: 510
+  # これを外れたら何かが壊れている、とみなして公開しない
+  hard_min_seconds: 240
+  hard_max_seconds: 660
+  # 台本が基準を満たさなかったときに作り直す回数（1回あたりGemini2呼び出し）
+  max_attempts: 3
+  # 台本作りに使える上限（分）。混雑時はここで打ち切り、音声合成の時間を残す
+  script_budget_minutes: 30
+  # 目安（外れても公開する）
+  min_script_chars: 1800
+  max_script_chars: 2600
+  # これを外れたら公開しない
+  hard_min_script_chars: 1200
+  hard_max_script_chars: 3600
+gemini:
+  # 最新モデルほど混雑するため、空いている順に試す
+  script_models:
+    - gemini-3.6-flash
+    - gemini-3.5-flash
+    - gemini-3.7-flash
+  # 未指定のモデル・TTS設定は既存 config.yaml から継承する。
+  tts_provider: cloud
+  hosts:
+    - speaker: Risa
+      display: リサ
+      voice: Kore
+      cloud_voice: ja-JP-Chirp3-HD-Kore
+      speaking_rate: 1.0
+      persona: 小さな手がかりや人の選択に心が動くAIホスト。わからないことは立ち止まって考える。
+    - speaker: Kenta
+      display: ケンタ
+      voice: Puck
+      cloud_voice: ja-JP-Chirp3-HD-Puck
+      speaking_rate: 1.0
+      persona: 身近なたとえや別の見方を差し出すAIホスト。教訓を急がず、相手の話から疑問を膨らませる。
+  cloud_tts:
+    sample_rate: 24000
+    gap_seconds: 0.4
+    sentence_gap: 0.10
+  tts_style: |
+    ふたりのAIホストが朝にゆったり話す番組です。同じ声と音量を保ち、
+    相手の言葉を受けて少し考え、温かな好奇心を込めて自然に会話してください。
+    大げさに驚いたり、ニュース原稿のように朗読したりしないでください。
