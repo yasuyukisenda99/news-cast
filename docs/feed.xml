@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:57:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:13:47 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：2026年12月05日（Sat）〜Nvidia揺るがす統治問題とTSMC1000億ドル増資の波紋</title>
+      <description>Nvidiaの経営トップを巡るSEC提出文書と議会証言の余波、TSMCのアリゾナ工場への1000億ドル追加投資の深層を解説。OpenAIの年換算売上500億ドルや安全性評価を巡る課題も取り上げます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-05.mp3" length="6023276" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-05.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 12:12:27 +0900</pubDate>
+      <itunes:duration>08:21</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月04日（Fri）Nvidia激震とAIインフラの行方、激変するエンタープライズCRM</title>
       <description>Nvidia前CEOの米上院証言とサプライチェーンの課題、安定を保つGPU市場の背景を分析。さらにOpenAIとSalesforceの提携などCRM再編の波を読み解きます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-21.mp3</guid>
       <pubDate>Sat, 21 Nov 2026 12:18:12 +0900</pubDate>
       <itunes:duration>10:05</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便 2026年11月20日（Fri）: デスクトップを動かすAIエージェントの光と影、そしてAnthropic歴史的IPO</title>
-      <description>GoogleやAppleによるOS操作型AIエージェントの台頭と顕在化する安全性の課題、さらにAnthropicのナスダック上場やNvidiaの経営体制刷新など、激動するAI業界の深層を読み解きます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-20.mp3" length="5216300" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-20.mp3</guid>
-      <pubDate>Fri, 20 Nov 2026 11:47:50 +0900</pubDate>
-      <itunes:duration>07:14</itunes:duration>
     </item>
   </channel>
 </rss>
