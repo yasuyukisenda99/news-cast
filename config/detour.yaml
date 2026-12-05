@@ -5,7 +5,8 @@ podcast:
   base_url: https://yasuyukisenda99.github.io/news-cast/detour
   language: ja
   episode_minutes: 7
-  keep_episodes: 14
+  # ページとRSSに並べる本数。これを超えた回の音声は削除する（題材の履歴は残る）
+  keep_episodes: 60
   # docs/detour/ 直下に置いたサムネイル
   image: cover-detour.jpg
 experiment:

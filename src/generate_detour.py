@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Isolated 14-calendar-day curiosity podcast; never invokes the news runner."""
+"""Isolated daily curiosity podcast; never invokes the news runner."""
 import argparse
 import copy
 import datetime as dt
@@ -383,6 +383,21 @@ def read_meta(out=OUT):
     return json.loads(path.read_text()) if path.exists() else []
 
 
+def read_history(out=OUT):
+    """取り上げた題材の全履歴。
+
+    古い音声を整理しても題材の選び方が後戻りしないよう、配信一覧とは別に持つ。
+    履歴ファイルがない旧運用からは、手元の配信一覧から起こす。
+    """
+    path = out / 'history.json'
+    history = json.loads(path.read_text()) if path.exists() else [
+        {'date': ep['date'], 'topic_id': ep['topic_id'],
+         'category': ep.get('category'), 'sources': ep.get('sources') or []}
+        for ep in read_meta(out)]
+    history.sort(key=lambda ep: ep['date'], reverse=True)
+    return history
+
+
 def render_page(cfg, meta, out, start=None):
     start = start or (meta[0].get('experiment_start') if meta else None)
     cards = []
@@ -400,7 +415,7 @@ def render_page(cfg, meta, out, start=None):
 <button type="submit">この端末に保存</button><output aria-live="polite"></output></fieldset></form></article>''')
     template = (ASSETS / 'index.html').read_text()
     page = template.replace('{{TITLE}}', esc(cfg['podcast']['title'])).replace('{{DESCRIPTION}}', esc(cfg['podcast']['description']))
-    status = f'{start} 開始・14日間' if start else '開始日は未設定です。まだ音声はありません。'
+    status = f'{start} 開始・毎日更新' if start else '開始日は未設定です。まだ音声はありません。'
     page = page.replace('{{STATUS}}', esc(status)).replace('{{EPISODES}}', '\n'.join(cards) or '<p>まだ配信はありません。開始後、ここに音声と出典が並びます。</p>')
     (out / 'index.html').write_text(page)
     shutil.copyfile(ASSETS / 'feedback.js', out / 'feedback.js')
@@ -417,9 +432,6 @@ def run(cfg, start, today, *, skip_tts=False, out=OUT):
     if any(ep['date'] == date for ep in meta):
         print('[detour] 本日分は配信済みです')
         return 0
-    if len(meta) >= 14:
-        print('[detour] 14回配信済み。生成しません')
-        return 0
     if meta and any(ep['experiment_start'] != str(start) for ep in meta):
         raise ValueError('既存実験の開始日は変更できません。新しい実験は別の公開先で作成してください')
     api_key = os.environ.get('GEMINI_API_KEY')
@@ -428,7 +440,8 @@ def run(cfg, start, today, *, skip_tts=False, out=OUT):
     if not skip_tts and cfg['gemini']['tts_provider'] == 'cloud' and not os.environ.get('GCP_SA_KEY'):
         raise ValueError('GCP_SA_KEY が必要です')
     topics = json.loads((ROOT / 'config/detour-topics.json').read_text())
-    topic, sources = collect_story(topics, meta, today.date())
+    history = read_history(out)
+    topic, sources = collect_story(topics, history, today.date())
     budget = float(cfg['experiment'].get('script_budget_minutes', 20))
     episode = build_episode(cfg, topic, sources, api_key,
                             deadline=time.monotonic() + budget * 60)
@@ -463,16 +476,32 @@ def run(cfg, start, today, *, skip_tts=False, out=OUT):
                          duration=duration, pub_date=today.isoformat(), topic_id=topic['id'],
                          category=topic['category'], experiment_start=str(start), sources=public_sources))
         meta.sort(key=lambda ep: ep['date'], reverse=True)
+        history.insert(0, dict(date=date, topic_id=topic['id'],
+                               category=topic['category'], sources=public_sources))
+        # 配信一覧は直近ぶんだけ。音声が増え続けると公開サイトが重くなる
+        keep = int(cfg['podcast'].get('keep_episodes') or 0)
+        retired = meta[keep:] if keep > 0 else []
+        meta = meta[:keep] if keep > 0 else meta
         shared.build_feed(cfg, meta, output_dir=stage)
         render_page(cfg, meta, stage, start)
-        (stage / 'episodes.json').write_text(json.dumps(meta, ensure_ascii=False, indent=2))
+        bookkeeping = {'episodes.json': meta, 'history.json': history}
+        for name, data in bookkeeping.items():
+            (stage / name).write_text(json.dumps(data, ensure_ascii=False, indent=2))
         # Complete every generation/check before touching public output. Commit only on success.
         (out / 'episodes').mkdir(parents=True, exist_ok=True)
         for path in sorted(stage.rglob('*')):
-            if path.is_file() and path.name != 'episodes.json':
+            if path.is_file() and path.name not in bookkeeping:
                 dest = out / path.relative_to(stage)
                 os.replace(path, dest)
-        os.replace(stage / 'episodes.json', out / 'episodes.json')
+        for name in bookkeeping:
+            os.replace(stage / name, out / name)
+        # 一覧から外れた回の音声と台本を削除。題材の履歴は history.json に残る
+        for old in retired:
+            for name in (old['file'], f"{old['date']}.json"):
+                stale = out / 'episodes' / name
+                if stale.exists():
+                    stale.unlink()
+                    print(f'[detour] 一覧から外れた回を整理: {name}')
     print(f'[detour] Day {day} 配信ファイルを作成しました')
     return 0
 

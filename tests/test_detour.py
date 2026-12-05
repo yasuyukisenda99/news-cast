@@ -38,15 +38,19 @@ class DetourTests(unittest.TestCase):
     def tearDown(self):
         self.temp.cleanup()
 
-    def invoke(self, *, duration=420, skip_tts=False):
+    def invoke(self, *, duration=420, skip_tts=False, cfg=None, today=None, topic=None):
+        collect = patch.object(detour, 'collect_story',
+                               return_value=(topic or self.topic, self.sources))
         with patch.object(detour, 'ROOT', self.root), \
              patch.dict(os.environ, {'GEMINI_API_KEY': 'test-only', 'GCP_SA_KEY': '{}'}), \
-             patch.object(detour, 'collect_story', return_value=(self.topic, self.sources)), \
+             collect as collected, \
              patch.object(detour, 'build_episode', return_value=self.episode), \
              patch.object(shared, 'synthesize', return_value=b'pcm'), \
              patch.object(shared, 'pcm_to_mp3', side_effect=lambda pcm, path: path.write_bytes(b'mp3')), \
              patch.object(shared, 'mp3_duration_seconds', return_value=duration):
-            return detour.run(self.cfg, '2026-11-01', self.today, skip_tts=skip_tts, out=self.out)
+            self.collected = collected
+            return detour.run(cfg or self.cfg, '2026-11-01', today or self.today,
+                              skip_tts=skip_tts, out=self.out)
 
     def test_workflow_calendar_guard_and_shell_syntax(self):
         import yaml
@@ -123,6 +127,36 @@ class DetourTests(unittest.TestCase):
         with patch.object(detour,'collect_story',side_effect=AssertionError('API must not run')):
             detour.run(self.cfg,'2026-11-01',self.today,out=self.out)
         self.assertEqual(before,{str(p):p.read_bytes() for p in self.out.rglob('*') if p.is_file()})
+
+    def test_fifteenth_episode_still_publishes(self):
+        # 14回で静かに止まり、3週間配信されなくなった件の回帰
+        past = [dict(date=f'2026-10-{18 + i}', day=i + 1, file=f'detour-2026-10-{18 + i}.mp3',
+                     title='t', description='d', size=1, duration=420,
+                     pub_date='2026-10-18T07:00:00+09:00', topic_id=f'past{i}',
+                     category='自然', experiment_start='2026-11-01', sources=[])
+                for i in range(14)]
+        (self.out / 'episodes.json').write_text(json.dumps(past, ensure_ascii=False))
+        self.assertEqual(self.invoke(), 0)
+        meta = detour.read_meta(self.out)
+        self.assertEqual(len(meta), 15)
+        self.assertEqual(meta[0]['date'], '2026-11-01')
+
+    def test_retired_episodes_are_deleted_but_topic_history_remains(self):
+        cfg = copy.deepcopy(self.cfg)
+        cfg['podcast']['keep_episodes'] = 1
+        self.invoke(cfg=cfg, topic=dict(id='first', category='自然'))
+        self.assertTrue((self.out / 'episodes/detour-2026-11-01.mp3').exists())
+        later = self.today + dt.timedelta(days=1)
+        self.invoke(cfg=cfg, today=later, topic=dict(id='second', category='ことば'))
+        # 一覧から外れた回のファイルは消える
+        self.assertEqual([ep['date'] for ep in detour.read_meta(self.out)], ['2026-11-02'])
+        self.assertFalse((self.out / 'episodes/detour-2026-11-01.mp3').exists())
+        self.assertFalse((self.out / 'episodes/2026-11-01.json').exists())
+        self.assertTrue((self.out / 'episodes/detour-2026-11-02.mp3').exists())
+        # 題材の履歴は消えない＝同じ題材が早々に再登場しない
+        history = detour.read_history(self.out)
+        self.assertEqual([ep['topic_id'] for ep in history], ['second', 'first'])
+        self.assertEqual([ep['topic_id'] for ep in detour.read_meta(self.out)], ['second'])
 
     def test_start_date_cannot_reuse_old_experiment(self):
         self.invoke()
