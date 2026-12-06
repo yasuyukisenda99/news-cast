@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-07",
+    "day": 44,
+    "file": "detour-2026-12-07.mp3",
+    "title": "幹に水をためる木と、頭の中の定規",
+    "description": "幹に大量の水を蓄えるバオバブや多肉植物の特徴を通して、自分たちの当たり前を見つめ直す朝の会話。雨に合わせて太さが変わる幹や夕暮れにだけ素早く開く花、人々との深い関わりから、固定観念の定規を緩めてみる視点をお届けします。",
+    "size": 3756140,
+    "duration": 312,
+    "pub_date": "2026-12-07T03:42:58.308630+09:00",
+    "topic_id": "baobab",
+    "category": "自然",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Adansonia",
+        "publisher": "Wikipedia (English)",
+        "sha256": "a60a639c9eaa6bf11db42af7d7299a5d9e270e3a6276c46eb3add39b82d98dd4",
+        "retrieved_at": "2026-12-06T18:42:58.495781+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Succulent_plant",
+        "publisher": "Wikipedia (English)",
+        "sha256": "fe3651cea56438869faa0dc632b459cfde1c96ce86756f333825f56472c0f801",
+        "retrieved_at": "2026-12-06T18:42:58.744976+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "day": 43,
     "file": "detour-2026-12-06.mp3",

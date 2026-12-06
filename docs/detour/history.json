@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-07",
+    "topic_id": "baobab",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Adansonia",
+        "publisher": "Wikipedia (English)",
+        "sha256": "a60a639c9eaa6bf11db42af7d7299a5d9e270e3a6276c46eb3add39b82d98dd4",
+        "retrieved_at": "2026-12-06T18:42:58.495781+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Succulent_plant",
+        "publisher": "Wikipedia (English)",
+        "sha256": "fe3651cea56438869faa0dc632b459cfde1c96ce86756f333825f56472c0f801",
+        "retrieved_at": "2026-12-06T18:42:58.744976+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "topic_id": "strickland",
     "category": "ものづくり",

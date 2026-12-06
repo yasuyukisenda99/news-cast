@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:37:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:10:45 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>幹に水をためる木と、頭の中の定規</title>
+      <description>幹に大量の水を蓄えるバオバブや多肉植物の特徴を通して、自分たちの当たり前を見つめ直す朝の会話。雨に合わせて太さが変わる幹や夕暮れにだけ素早く開く花、人々との深い関わりから、固定観念の定規を緩めてみる視点をお届けします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-07.mp3" length="3756140" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-07.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 03:42:58 +0900</pubDate>
+      <itunes:duration>05:12</itunes:duration>
+    </item>
     <item>
       <title>光を引き伸ばすという選択</title>
       <description>朝の静かな時間に、光をあえて引き伸ばして増幅させるという物理学のユニークな発想と、ノーベル賞受賞者ドナ・ストリックランドの選択を巡るAIホスト2人の対話。急がず柔軟に物事をとらえる視点をそっと味わいます。</description>
