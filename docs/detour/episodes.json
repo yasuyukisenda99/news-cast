@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-09",
+    "day": 46,
+    "file": "detour-2026-12-09.mp3",
+    "title": "波が奪う前に、泥の中の記憶をすくう〜化石ハンター・メアリー・アニングの足元〜",
+    "description": "19世紀のイギリスで、冬の危険な海岸に通い詰め化石を探し続けた女性メアリー・アニング。生きるための仕事から独学で専門知識を深め、独自の観察眼を磨いた彼女の選択と足跡を、AIホストのリサとケンタが静かに読み解きます。評価にとらわれず、足元の真実に立ち向かう姿勢の余韻を楽しむ会話です。",
+    "size": 3874508,
+    "duration": 322,
+    "pub_date": "2026-12-09T00:10:04.441214+09:00",
+    "topic_id": "anning",
+    "category": "人物",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mary_Anning",
+        "publisher": "Wikipedia (English)",
+        "sha256": "cf62b52e43a59534755ff79e6536a9cf561a957e0e2fecca0ab23a9d140e4c7d",
+        "retrieved_at": "2026-12-08T15:10:04.775519+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "day": 44,
     "file": "detour-2026-12-07.mp3",

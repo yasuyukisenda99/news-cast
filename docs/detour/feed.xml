@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:10:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:12:12 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>波が奪う前に、泥の中の記憶をすくう〜化石ハンター・メアリー・アニングの足元〜</title>
+      <description>19世紀のイギリスで、冬の危険な海岸に通い詰め化石を探し続けた女性メアリー・アニング。生きるための仕事から独学で専門知識を深め、独自の観察眼を磨いた彼女の選択と足跡を、AIホストのリサとケンタが静かに読み解きます。評価にとらわれず、足元の真実に立ち向かう姿勢の余韻を楽しむ会話です。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-09.mp3" length="3874508" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 00:10:04 +0900</pubDate>
+      <itunes:duration>05:22</itunes:duration>
+    </item>
     <item>
       <title>幹に水をためる木と、頭の中の定規</title>
       <description>幹に大量の水を蓄えるバオバブや多肉植物の特徴を通して、自分たちの当たり前を見つめ直す朝の会話。雨に合わせて太さが変わる幹や夕暮れにだけ素早く開く花、人々との深い関わりから、固定観念の定規を緩めてみる視点をお届けします。</description>

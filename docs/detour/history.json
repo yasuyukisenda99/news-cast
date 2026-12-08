@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-09",
+    "topic_id": "anning",
+    "category": "人物",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mary_Anning",
+        "publisher": "Wikipedia (English)",
+        "sha256": "cf62b52e43a59534755ff79e6536a9cf561a957e0e2fecca0ab23a9d140e4c7d",
+        "retrieved_at": "2026-12-08T15:10:04.775519+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "topic_id": "baobab",
     "category": "自然",
