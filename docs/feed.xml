@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:15:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:26:23 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：2026年12月08日（Tue）――GEOブームの現在地とエージェント連携の胎動</title>
+      <description>Search Engine LandによるGEO効果減退の検証と広告業界の動きを深掘り。DoorDashのAI連携やSunoのラベル新基準も解説します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-08.mp3" length="5931692" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 16:25:10 +0900</pubDate>
+      <itunes:duration>08:14</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便 2026年12月07日（Mon）: NVIDIA公聴会とAIツール淘汰の兆候</title>
       <description>2026年12月07日放送。NVIDIA CEOの米議会証言と規制動向、評価額1億ドルから閉鎖に至ったAIツール「Anything」に見る業界再編、さらにAI検索最適化（GEO）の最新動向を深掘り解説します。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-24.mp3</guid>
       <pubDate>Tue, 24 Nov 2026 14:43:48 +0900</pubDate>
       <itunes:duration>07:47</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便 - 2026年11月23日（Mon）：巨額資金が集まるAI最前線と開発速度規制の議論</title>
-      <description>2026年11月23日のニュース。Anthropicへの投資加速やOpenAIによるAI開発制限の議論、AIプライバシーやエンタメ業界への影響まで、研究者と記者の視点から徹底解説します。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-23.mp3" length="5141132" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-23.mp3</guid>
-      <pubDate>Mon, 23 Nov 2026 11:15:11 +0900</pubDate>
-      <itunes:duration>07:08</itunes:duration>
     </item>
   </channel>
 </rss>
