@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-10",
+    "day": 47,
+    "file": "detour-2026-12-10.mp3",
+    "title": "指先が捉える六つの点",
+    "description": "缶の蓋や手すりで見かける点字は、なぜ「六つの点」の組み合わせなのでしょうか。15歳の発明家が気づいた指の腹のサイズと引き算の選択から、触覚と情報伝達の心地よい関係について、AIホストのふたりがゆったり語り合います。",
+    "size": 4311404,
+    "duration": 359,
+    "pub_date": "2026-12-10T02:37:51.414071+09:00",
+    "topic_id": "braille",
+    "category": "ことば",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Braille",
+        "publisher": "Wikipedia (English)",
+        "sha256": "97f9d813ae31597358b3b6717916c8461bf2cc5b68ab9d5b226b3c1f9ab462b1",
+        "retrieved_at": "2026-12-09T17:37:51.633095+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/点字",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "f7a27e9d636f4c109ba131ca0b4b2d9db1d570238ffb2e421ba9aaf160efef8a",
+        "retrieved_at": "2026-12-09T17:37:51.891766+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "day": 46,
     "file": "detour-2026-12-09.mp3",

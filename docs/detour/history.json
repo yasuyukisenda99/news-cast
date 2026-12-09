@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-10",
+    "topic_id": "braille",
+    "category": "ことば",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Braille",
+        "publisher": "Wikipedia (English)",
+        "sha256": "97f9d813ae31597358b3b6717916c8461bf2cc5b68ab9d5b226b3c1f9ab462b1",
+        "retrieved_at": "2026-12-09T17:37:51.633095+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/点字",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "f7a27e9d636f4c109ba131ca0b4b2d9db1d570238ffb2e421ba9aaf160efef8a",
+        "retrieved_at": "2026-12-09T17:37:51.891766+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "topic_id": "anning",
     "category": "人物",
