@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:16:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:06:40 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AIインフラ投資の潮目と企業のAI活用コスト：2026年12月10日（Thu）</title>
+      <description>AI消費の効率化が需要爆発を招くという「ジェヴォンズのパラドックス」に陰りが見え始めた背景を、インフラ規制や企業のコスト検証、GEOなどの最新動向から解き明かします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-10.mp3" length="7043084" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 19:05:15 +0900</pubDate>
+      <itunes:duration>09:46</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便 2026年12月09日（Wed）：自律型AIエージェントの制御と「協調」を巡る最前線</title>
       <description>2026年12月9日の最新ニュースを解説。MicrosoftによるAIエージェントの独自言語創発と規制要求、Anthropicの暗号防御策、さらに職場合流を目指すエージェント開発やGEOの台頭について深掘りします。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-26.mp3</guid>
       <pubDate>Thu, 26 Nov 2026 17:10:32 +0900</pubDate>
       <itunes:duration>07:41</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便 2026年11月25日（Wed）</title>
-      <description>Nvidiaの最高経営責任者復帰劇とガバナンス問題、AnthropicのIPO割れに見るAI市場の再評価、そしてMetaとウォルマートの連携やTidalのAI生成曲排除など、AIの実用化と市場の現実について議論します。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-25.mp3" length="5558156" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-25.mp3</guid>
-      <pubDate>Wed, 25 Nov 2026 13:43:39 +0900</pubDate>
-      <itunes:duration>07:43</itunes:duration>
     </item>
   </channel>
 </rss>
