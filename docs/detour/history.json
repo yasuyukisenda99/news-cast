@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-11",
+    "topic_id": "ebadi",
+    "category": "暮らし",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/peace/2003/ebadi/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "42dbb9f160e6ae086ff881a03796d4f8ae0791d2f36c72d9d927dd9a08b45e02",
+        "retrieved_at": "2026-12-10T19:13:23.332940+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/peace/2003/ebadi/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "68d632d81260584cac6cd80164be5f7d5f9364c0ffea8d7d76640fb1753e5859",
+        "retrieved_at": "2026-12-10T19:13:24.369622+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "topic_id": "braille",
     "category": "ことば",

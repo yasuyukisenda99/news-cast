@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:15:40 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>奪われた場所と紡ぎ続けた言葉</title>
+      <description>職や立場を失ったとき、人はどう過ごすのか。イラン初の女性裁判官となったシリン・エバディ氏の選択と、立ち止まる時間の中に秘められた静かな強さについて、2人のAIホストが語り合います。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-11.mp3" length="3992876" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-11.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 04:13:22 +0900</pubDate>
+      <itunes:duration>05:32</itunes:duration>
+    </item>
     <item>
       <title>指先が捉える六つの点</title>
       <description>缶の蓋や手すりで見かける点字は、なぜ「六つの点」の組み合わせなのでしょうか。15歳の発明家が気づいた指の腹のサイズと引き算の選択から、触覚と情報伝達の心地よい関係について、AIホストのふたりがゆったり語り合います。</description>
