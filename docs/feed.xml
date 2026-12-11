@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:06:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:16:06 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便 2026年12月11日（Fri）: プラットフォーマーのエージェント包囲網と激変する業務基盤</title>
+      <description>2026年12月11日のニュースから、MetaのビジネスAI「Muse」の外部SaaS連携拡大とメッセージング基盤でのエージェント排除の動き、さらにNvidiaの地政学規制とGoogle社内の開発速度を巡る波紋を深掘りします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-11.mp3" length="6574220" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-11.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 20:14:15 +0900</pubDate>
+      <itunes:duration>09:07</itunes:duration>
+    </item>
     <item>
       <title>AIインフラ投資の潮目と企業のAI活用コスト：2026年12月10日（Thu）</title>
       <description>AI消費の効率化が需要爆発を招くという「ジェヴォンズのパラドックス」に陰りが見え始めた背景を、インフラ規制や企業のコスト検証、GEOなどの最新動向から解き明かします。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-27.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 13:00:22 +0900</pubDate>
       <itunes:duration>07:02</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便 2026年11月26日（Thu）</title>
-      <description>AI検索・回答エンジン最適化（GEO/AEO）への移行がもたらすマーケティング構造の変化と、AI企業のデータ倫理・ガバナンス課題について議論します。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-26.mp3" length="5539724" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 17:10:32 +0900</pubDate>
-      <itunes:duration>07:41</itunes:duration>
     </item>
   </channel>
 </rss>
