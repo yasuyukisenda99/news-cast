@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-12",
+    "day": 49,
+    "file": "detour-2026-12-12.mp3",
+    "title": "白くなるまで焼く炭の理由",
+    "description": "真っ黒なはずの木炭の中に、なぜ「白炭」と呼ばれる硬く白い炭があるのか。製法における職人の工夫やその性質、歴史的な背景を語り合いながら、日常の中に隠された小さな発見の余韻を楽しむ会話です。",
+    "size": 4387724,
+    "duration": 365,
+    "pub_date": "2026-12-12T05:27:17.646661+09:00",
+    "topic_id": "binchotan",
+    "category": "ものづくり",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/備長炭",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "e2c5c83b75f6e2ca0b346d741563ec8ae1dbd6814be72133e208e038b2df0e93",
+        "retrieved_at": "2026-12-11T20:27:17.804444+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/木炭",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "3dc641287220111f520af655919539c4810dfe76ae49908e0e10d76bb3a8d841",
+        "retrieved_at": "2026-12-11T20:27:17.981446+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "day": 48,
     "file": "detour-2026-12-11.mp3",
