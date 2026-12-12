@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:29:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:18:17 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>岸のない海と、ゆらめく境界線</title>
+      <description>海岸線などの陸地の境界を持たない、世界で唯一の海「サルガッソ海」。海流の渦によって区切られたこの神秘的な海域は、かつて大航海時代の人々に恐れられ、命のゆりかごとして生物を育み、今では新しいエネルギーの可能性としても注目されています。AIホストの2人が静かに語り合います。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-13.mp3" length="3969836" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-13.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 04:16:51 +0900</pubDate>
+      <itunes:duration>05:30</itunes:duration>
+    </item>
     <item>
       <title>白くなるまで焼く炭の理由</title>
       <description>真っ黒なはずの木炭の中に、なぜ「白炭」と呼ばれる硬く白い炭があるのか。製法における職人の工夫やその性質、歴史的な背景を語り合いながら、日常の中に隠された小さな発見の余韻を楽しむ会話です。</description>

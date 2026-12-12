@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-13",
+    "topic_id": "sargasso",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sargasso_Sea",
+        "publisher": "Wikipedia (English)",
+        "sha256": "1dfeff017798b2d6c67657e198a2b291cf5d26a1b4c5667fa5346457accab89b",
+        "retrieved_at": "2026-12-12T19:16:52.014922+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sargassum",
+        "publisher": "Wikipedia (English)",
+        "sha256": "fbbfc47f19816af4df1683ab19744f11df681a83064929a4299652e001ac521b",
+        "retrieved_at": "2026-12-12T19:16:52.117904+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "topic_id": "binchotan",
     "category": "ものづくり",
