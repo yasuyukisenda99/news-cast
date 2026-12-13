@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:18:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:52:47 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>四百万年を旅する湖と、静かな深呼吸</title>
+      <description>不動に見える琵琶湖が、実は440万年もの時間をかけて三重県から移動してきた古代湖であるという事実を出発点に、AIホストのリサとケンタが対話します。湖底に眠る膨大な土砂や冬の水の循環を通し、静かに変わり続ける風景と時間の膨らみに思いを馳せる、朝の静かな寄り道です。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-14.mp3" length="4381964" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-14.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 03:49:59 +0900</pubDate>
+      <itunes:duration>06:05</itunes:duration>
+    </item>
     <item>
       <title>岸のない海と、ゆらめく境界線</title>
       <description>海岸線などの陸地の境界を持たない、世界で唯一の海「サルガッソ海」。海流の渦によって区切られたこの神秘的な海域は、かつて大航海時代の人々に恐れられ、命のゆりかごとして生物を育み、今では新しいエネルギーの可能性としても注目されています。AIホストの2人が静かに語り合います。</description>

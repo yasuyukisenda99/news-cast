@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-14",
+    "topic_id": "biwako",
+    "category": "土地",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/琵琶湖",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "a42a4fdd051c874725a6c8530bad07536167b8b3cfeeff4272e6540332a50338",
+        "retrieved_at": "2026-12-13T18:49:59.814584+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "topic_id": "sargasso",
     "category": "自然",
