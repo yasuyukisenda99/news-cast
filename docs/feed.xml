@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:46:50 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便 - 2026年12月14日（Mon）：AI開発の成長減速と安全性規制の分岐点</title>
+      <description>OpenAIの売上減速報道と元安全担当者による法制化の働きかけを軸に、フロンティアAI開発の収益性と安全性のせめぎ合い、さらにGEOなど検索市場の構造変化を掘り下げます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-14.mp3" length="5574284" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-14.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 18:45:42 +0900</pubDate>
+      <itunes:duration>07:44</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月13日（Sun）フロンティアAIの減速局面と業界の構造変化</title>
       <description>OpenAIの収益目標未達の報道や元安全担当者による法規制への動きを軸に、フロンティアAI開発の曲がり角と、SaaS企業の価格改定やデータセンター冷却技術など周辺領域の変化を読み解きます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-11-30.mp3</guid>
       <pubDate>Mon, 30 Nov 2026 12:05:39 +0900</pubDate>
       <itunes:duration>08:54</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年11月29日（Sun）テック巨頭の法廷闘争とAIモデルの現場摩擦</title>
-      <description>2026年11月29日号。OpenAIによるAppleへの反訴とプラットフォーム覇権争い、Anthropicの「業務サボタージュ」疑惑の技術的背景、Sakana AIの国内産業戦略やHubSpotのSaaS評価まで深く読み解きます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-11-29.mp3" length="7988876" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-11-29.mp3</guid>
-      <pubDate>Sun, 29 Nov 2026 11:46:23 +0900</pubDate>
-      <itunes:duration>11:05</itunes:duration>
     </item>
   </channel>
 </rss>
