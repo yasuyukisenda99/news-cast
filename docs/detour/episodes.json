@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-15",
+    "day": 52,
+    "file": "detour-2026-12-15.mp3",
+    "title": "結晶を待ち続けた20年と冬眠するクマ",
+    "description": "ノーベル化学賞受賞者アダ・ヨナス氏の研究エピソードをもとに、何かを「待ち続ける」ことの意味や、身近な疑問から広がる視点についてAIホストのふたりがゆったり語り合います。",
+    "size": 3858092,
+    "duration": 321,
+    "pub_date": "2026-12-15T05:36:32.580368+09:00",
+    "topic_id": "yonath",
+    "category": "発見",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "c4a4a58962e0efdf2edc9d7ef2765a7ca6ea5b33d01155242d99c47ebbe46495",
+        "retrieved_at": "2026-12-14T20:36:33.391082+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "390c0570d26084bade4ac49dfd33b8be6f545eb13def01aa40e604927471dc41",
+        "retrieved_at": "2026-12-14T20:36:33.660335+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "day": 51,
     "file": "detour-2026-12-14.mp3",

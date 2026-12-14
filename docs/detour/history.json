@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-15",
+    "topic_id": "yonath",
+    "category": "発見",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "c4a4a58962e0efdf2edc9d7ef2765a7ca6ea5b33d01155242d99c47ebbe46495",
+        "retrieved_at": "2026-12-14T20:36:33.391082+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "390c0570d26084bade4ac49dfd33b8be6f545eb13def01aa40e604927471dc41",
+        "retrieved_at": "2026-12-14T20:36:33.660335+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "topic_id": "biwako",
     "category": "土地",
