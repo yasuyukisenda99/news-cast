@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:08:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:13:35 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>割れた跡を景色に変える、漆と金継ぎの寄り道</title>
+      <description>壊れた器の傷を隠さず、漆や金で直して味わいとする「金継ぎ」。本金粉だけでなく色漆を使った修繕や歴史的エピソード、漆の古い歴史に触れながら、完璧さを求めすぎないものの見方やものとの付き合い方について、AIホストの2人が静かに言葉を交わします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-17.mp3" length="4205420" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-17.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 00:03:14 +0900</pubDate>
+      <itunes:duration>05:50</itunes:duration>
+    </item>
     <item>
       <title>野山を歩いた足跡と、道端の草花</title>
       <description>独学の植物学者・牧野富太郎の足跡をたどりながら、制度や枠組みにとらわれず草花を愛し続けた一人の人の選択と観察の眼差しについて、AIホストのふたりが静かに語り合います。</description>

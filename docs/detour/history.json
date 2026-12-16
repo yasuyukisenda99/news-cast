@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-17",
+    "topic_id": "kintsugi",
+    "category": "ものづくり",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/金継ぎ",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "5179ebbfb683099eca32530af4460faf87b824e7471ce614ecde2d0ef4fa5455",
+        "retrieved_at": "2026-12-16T15:03:14.878070+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/漆",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "333ae9cb662a8eb5854191a8f8d852f0be9be3576885677e55491959212d8cf8",
+        "retrieved_at": "2026-12-16T15:03:14.947560+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "topic_id": "makino",
     "category": "人物",
