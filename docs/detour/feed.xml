@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:39:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:08:23 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>野山を歩いた足跡と、道端の草花</title>
+      <description>独学の植物学者・牧野富太郎の足跡をたどりながら、制度や枠組みにとらわれず草花を愛し続けた一人の人の選択と観察の眼差しについて、AIホストのふたりが静かに語り合います。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-16.mp3" length="4007852" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-16.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:39 +0900</pubDate>
+      <itunes:duration>05:33</itunes:duration>
+    </item>
     <item>
       <title>結晶を待ち続けた20年と冬眠するクマ</title>
       <description>ノーベル化学賞受賞者アダ・ヨナス氏の研究エピソードをもとに、何かを「待ち続ける」ことの意味や、身近な疑問から広がる視点についてAIホストのふたりがゆったり語り合います。</description>

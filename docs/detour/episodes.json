@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-16",
+    "day": 53,
+    "file": "detour-2026-12-16.mp3",
+    "title": "野山を歩いた足跡と、道端の草花",
+    "description": "独学の植物学者・牧野富太郎の足跡をたどりながら、制度や枠組みにとらわれず草花を愛し続けた一人の人の選択と観察の眼差しについて、AIホストのふたりが静かに語り合います。",
+    "size": 4007852,
+    "duration": 333,
+    "pub_date": "2026-12-16T09:00:39.486377+09:00",
+    "topic_id": "makino",
+    "category": "人物",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/牧野富太郎",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "f67dd1ff110222a75475ec9bde2dc4c95a4ff8b35fb8ea58f9de0cc1c9b87877",
+        "retrieved_at": "2026-12-16T00:00:39.690392+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "day": 52,
     "file": "detour-2026-12-15.mp3",

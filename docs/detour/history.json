@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-16",
+    "topic_id": "makino",
+    "category": "人物",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/牧野富太郎",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "f67dd1ff110222a75475ec9bde2dc4c95a4ff8b35fb8ea58f9de0cc1c9b87877",
+        "retrieved_at": "2026-12-16T00:00:39.690392+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "topic_id": "yonath",
     "category": "発見",
