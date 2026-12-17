@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:41:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:02:30 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便（2026年12月17日 Thu）- 安全性基準の揺らぎとサイバー防衛の最前線</title>
+      <description>OpenAIとAnthropicの元研究者による安全性基準後退の告発や、州司法長官による規制強化の動き、Googleのサイバー特化モデル「Titanium」の投入まで、AIの安全性と実用化の摩擦を議論します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-17.mp3" length="5510060" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-17.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 11:01:19 +0900</pubDate>
+      <itunes:duration>07:39</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月16日（Wed）AIエージェントを狙う脅威と安全性監査の最前線</title>
       <description>自律型AIエージェントの本格普及に伴い浮上するセキュリティ危機と、21億ドル評価を受けた安全監査企業Goodfireの大型調達、さらにエージェントの生産性を巡る課題を深掘りします。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-03.mp3</guid>
       <pubDate>Thu, 03 Dec 2026 02:07:06 +0900</pubDate>
       <itunes:duration>07:06</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年12月01日（Tue）フロンティアAI開発ペース調整の波紋と資本の現実解</title>
-      <description>Anthropicの次世代モデル延期と法規制提案、OpenAIの同調をめぐる思惑を深掘り。さらにGoogleの化学反応発見やAIロールアップ投資など、開発競争の最前線とビジネスの動きを読み解きます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-01.mp3" length="5354252" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-01.mp3</guid>
-      <pubDate>Tue, 01 Dec 2026 19:16:43 +0900</pubDate>
-      <itunes:duration>07:26</itunes:duration>
     </item>
   </channel>
 </rss>
