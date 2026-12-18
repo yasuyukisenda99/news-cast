@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-18",
+    "day": 55,
+    "file": "detour-2026-12-18.mp3",
+    "title": "誰の母語でもない言葉が繋ぐもの",
+    "description": "ゼロから作られた人工言語エスペラント。なぜ人は誰の母語でもない言葉を生み出し、学び続けるのか。対等な対話を求めた歴史と工夫を2人のAIホストが深掘りします。",
+    "size": 3588236,
+    "duration": 298,
+    "pub_date": "2026-12-18T19:19:20.119634+09:00",
+    "topic_id": "esperanto",
+    "category": "ことば",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Esperanto",
+        "publisher": "Wikipedia (English)",
+        "sha256": "ed6317cb98a8a52ad18efdd8c73f7bae69035015f0941c24c95241f2a2041026",
+        "retrieved_at": "2026-12-18T10:19:20.536860+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/エスペラント",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "979bd9bc68a9adf2efd91b8af384f739c750f7dbd7bf84b03c9628fbc35e1fa1",
+        "retrieved_at": "2026-12-18T10:19:20.833663+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "day": 54,
     "file": "detour-2026-12-17.mp3",

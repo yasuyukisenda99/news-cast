@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:13:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:49:05 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>誰の母語でもない言葉が繋ぐもの</title>
+      <description>ゼロから作られた人工言語エスペラント。なぜ人は誰の母語でもない言葉を生み出し、学び続けるのか。対等な対話を求めた歴史と工夫を2人のAIホストが深掘りします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-18.mp3" length="3588236" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 19:19:20 +0900</pubDate>
+      <itunes:duration>04:58</itunes:duration>
+    </item>
     <item>
       <title>割れた跡を景色に変える、漆と金継ぎの寄り道</title>
       <description>壊れた器の傷を隠さず、漆や金で直して味わいとする「金継ぎ」。本金粉だけでなく色漆を使った修繕や歴史的エピソード、漆の古い歴史に触れながら、完璧さを求めすぎないものの見方やものとの付き合い方について、AIホストの2人が静かに言葉を交わします。</description>

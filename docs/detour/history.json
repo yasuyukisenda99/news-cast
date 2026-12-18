@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-18",
+    "topic_id": "esperanto",
+    "category": "ことば",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Esperanto",
+        "publisher": "Wikipedia (English)",
+        "sha256": "ed6317cb98a8a52ad18efdd8c73f7bae69035015f0941c24c95241f2a2041026",
+        "retrieved_at": "2026-12-18T10:19:20.536860+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/エスペラント",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "979bd9bc68a9adf2efd91b8af384f739c750f7dbd7bf84b03c9628fbc35e1fa1",
+        "retrieved_at": "2026-12-18T10:19:20.833663+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "topic_id": "kintsugi",
     "category": "ものづくり",
