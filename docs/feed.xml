@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:06:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:59:04 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：2026年12月19日（Sat）—加速する資本の期待と安全な開発ペースの狭間で</title>
+      <description>Anthropicが直面する安全性重視の開発ペースとウォール街の成長期待の乖離を深掘り。Thinking MachinesのリアルタイムモデルやOpenAIの新機能、エージェント運用コストの現実まで議論します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-19.mp3" length="5701004" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 09:57:54 +0900</pubDate>
+      <itunes:duration>07:54</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月18日（Fri）半導体「遠隔文鎮化」構想とAI地政学の最前線</title>
       <description>米商務省による輸出規制チップの遠隔無効化構想とNvidiaを巡る議論を深掘り。欧州Mistralの対抗策や中国でのAI推薦グレーマーケットなど、技術と地政学の交差点に迫ります。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-05.mp3</guid>
       <pubDate>Sat, 05 Dec 2026 12:12:27 +0900</pubDate>
       <itunes:duration>08:21</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年12月04日（Fri）Nvidia激震とAIインフラの行方、激変するエンタープライズCRM</title>
-      <description>Nvidia前CEOの米上院証言とサプライチェーンの課題、安定を保つGPU市場の背景を分析。さらにOpenAIとSalesforceの提携などCRM再編の波を読み解きます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-04.mp3" length="6446348" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-04.mp3</guid>
-      <pubDate>Fri, 04 Dec 2026 19:56:34 +0900</pubDate>
-      <itunes:duration>08:57</itunes:duration>
     </item>
   </channel>
 </rss>
