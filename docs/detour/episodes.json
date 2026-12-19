@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-19",
+    "day": 56,
+    "file": "detour-2026-12-19.mp3",
+    "title": "木と木をつなぐ地下の糸",
+    "description": "「朝の寄り道（仮）」は、日常のふとした疑問から深掘りを楽しむトーク番組。今回は、森林の地下で木々と菌類をつなぐ「菌根ネットワーク」をテーマに、助け合いの物語と科学的な検証の視点を行き来しながら、自然の複雑さと未知の広がりに思いを馳せます。",
+    "size": 3850028,
+    "duration": 320,
+    "pub_date": "2026-12-19T18:51:33.167208+09:00",
+    "topic_id": "mycorrhiza",
+    "category": "自然",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network",
+        "publisher": "Wikipedia (English)",
+        "sha256": "ab0ff804c707795a872648db58a1484166dfd6f77424721924ca79ecfebcc78d",
+        "retrieved_at": "2026-12-19T09:51:33.320304+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mycorrhiza",
+        "publisher": "Wikipedia (English)",
+        "sha256": "2857ddc1a39e3e67d0d299e378549baeb21b975b36db4e675fed8e41d3af48ce",
+        "retrieved_at": "2026-12-19T09:51:33.414512+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "day": 55,
     "file": "detour-2026-12-18.mp3",

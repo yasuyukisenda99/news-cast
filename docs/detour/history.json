@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-19",
+    "topic_id": "mycorrhiza",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network",
+        "publisher": "Wikipedia (English)",
+        "sha256": "ab0ff804c707795a872648db58a1484166dfd6f77424721924ca79ecfebcc78d",
+        "retrieved_at": "2026-12-19T09:51:33.320304+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mycorrhiza",
+        "publisher": "Wikipedia (English)",
+        "sha256": "2857ddc1a39e3e67d0d299e378549baeb21b975b36db4e675fed8e41d3af48ce",
+        "retrieved_at": "2026-12-19T09:51:33.414512+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "topic_id": "esperanto",
     "category": "ことば",

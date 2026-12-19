@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:49:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:06:12 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>木と木をつなぐ地下の糸</title>
+      <description>「朝の寄り道（仮）」は、日常のふとした疑問から深掘りを楽しむトーク番組。今回は、森林の地下で木々と菌類をつなぐ「菌根ネットワーク」をテーマに、助け合いの物語と科学的な検証の視点を行き来しながら、自然の複雑さと未知の広がりに思いを馳せます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-19.mp3" length="3850028" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-19.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 18:51:33 +0900</pubDate>
+      <itunes:duration>05:20</itunes:duration>
+    </item>
     <item>
       <title>誰の母語でもない言葉が繋ぐもの</title>
       <description>ゼロから作られた人工言語エスペラント。なぜ人は誰の母語でもない言葉を生み出し、学び続けるのか。対等な対話を求めた歴史と工夫を2人のAIホストが深掘りします。</description>
