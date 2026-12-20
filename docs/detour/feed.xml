@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:06:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:05:17 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>探検家が選んだもう一つの道</title>
+      <description>北極探検家として世界的な名声を得たフリチョフ・ナンセンが、なぜ後半生で国際的な人道支援に没頭したのか。探検と難民支援という一見対極にある選択の裏にある共通の姿勢を、AIホストのリサとケンタが静かに語り合います。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-20.mp3" length="4698764" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 18:54:34 +0900</pubDate>
+      <itunes:duration>06:31</itunes:duration>
+    </item>
     <item>
       <title>木と木をつなぐ地下の糸</title>
       <description>「朝の寄り道（仮）」は、日常のふとした疑問から深掘りを楽しむトーク番組。今回は、森林の地下で木々と菌類をつなぐ「菌根ネットワーク」をテーマに、助け合いの物語と科学的な検証の視点を行き来しながら、自然の複雑さと未知の広がりに思いを馳せます。</description>

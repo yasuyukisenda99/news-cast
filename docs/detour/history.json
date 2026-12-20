@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-20",
+    "topic_id": "nansen",
+    "category": "暮らし",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/peace/1922/nansen/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "80fb13e8395ebf1eb7fb9f08a2072727a558ec78abfca12bb894120ad565c44f",
+        "retrieved_at": "2026-12-20T09:54:35.012727+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/peace/1922/nansen/biographical/",
+        "publisher": "Nobel Prize",
+        "sha256": "4dd9f6d94af68452950bae08336ecd74b43050dec2076aaa08de29d124b14137",
+        "retrieved_at": "2026-12-20T09:54:35.116863+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "topic_id": "mycorrhiza",
     "category": "自然",
