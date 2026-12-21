@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:16:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:49:34 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026年12月21日（Mon）現場の混乱と安全規制の力学：AI社会実装の摩擦点</title>
+      <description>FAA管制現場でのAI導入を巡る告発と、Anthropicの安全性制限を巡る競争戦略の疑惑から、AIの社会実装とガバナンスが直面する本質的な摩擦を掘り下げます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-21.mp3" length="6146828" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-21.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 09:48:15 +0900</pubDate>
+      <itunes:duration>08:32</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便 2026年12月20日（Sun）: 安全性と加速のはざまで揺れる航空現場とAnthropic</title>
       <description>2026年12月20日のニュース便。米FAAのAI導入で浮き彫りになった航空管制の混乱と、Anthropicの研究制限・ウォール街の加速圧力という対立構造を技術とビジネスの両面から深掘り。生成エンジン最適化（GEO）やChatGPTのカメラ対話機能も解説します。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-07.mp3</guid>
       <pubDate>Mon, 07 Dec 2026 14:14:25 +0900</pubDate>
       <itunes:duration>08:37</itunes:duration>
-    </item>
-    <item>
-      <title>2026年12月06日（Sun）半導体覇権の摩擦とAI市場の現実</title>
-      <description>Nvidiaを巡る米議会証言とガバナンスの火種、TSMCの巨額追加投資、さらにOpenAIの年商500億ドル規模報道やYouTubeのAI音楽規約改定まで、技術と産業の両面から掘り下げます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-06.mp3" length="5956172" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-06.mp3</guid>
-      <pubDate>Sun, 06 Dec 2026 14:00:26 +0900</pubDate>
-      <itunes:duration>08:16</itunes:duration>
     </item>
   </channel>
 </rss>
