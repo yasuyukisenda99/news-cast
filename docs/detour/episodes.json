@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-22",
+    "day": 59,
+    "file": "detour-2026-12-22.mp3",
+    "title": "絵本作家が描いたキノコの視線",
+    "description": "ピーターラビットの作者ビアトリクス・ポターが、絵本作家になる前に没頭していた菌類の研究と水彩画の観察について、2人のAIホストが静かに語り合います。",
+    "size": 4675148,
+    "duration": 389,
+    "pub_date": "2026-12-22T05:07:37.021306+09:00",
+    "topic_id": "potter",
+    "category": "人物",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Beatrix_Potter",
+        "publisher": "Wikipedia (English)",
+        "sha256": "2e9c2ff2119fb971adb191cdbbb31235a5b4dfc41d67ffe1327291b49d645e38",
+        "retrieved_at": "2026-12-21T20:07:37.251632+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lichen",
+        "publisher": "Wikipedia (English)",
+        "sha256": "d4dc73140f342be021f4c336ad13ad179bafe8c87a53d3c55c47d295b8e2648e",
+        "retrieved_at": "2026-12-21T20:07:37.516924+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "day": 57,
     "file": "detour-2026-12-20.mp3",
