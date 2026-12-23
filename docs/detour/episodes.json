@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-23",
+    "day": 60,
+    "file": "detour-2026-12-23.mp3",
+    "title": "朝の寄り道：ひっつき虫の秘密と10年の歩み",
+    "description": "散歩の後に服についた植物の実を顕微鏡で覗いたことから始まった面ファスナーの発明ストーリー。一瞬の気づきを形にするためにかかった10年間と、宇宙へと広がった意外な歴史をふたりで静かに紐解きます。",
+    "size": 4447628,
+    "duration": 370,
+    "pub_date": "2026-12-23T20:09:22.758413+09:00",
+    "topic_id": "velcro",
+    "category": "ものづくり",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hook-and-loop_fastener",
+        "publisher": "Wikipedia (English)",
+        "sha256": "cc1c4e42202b6d6d019b54d2d1fdc3406ac509a0178c680a9b986091831f60e6",
+        "retrieved_at": "2026-12-23T11:09:22.858273+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Biomimetics",
+        "publisher": "Wikipedia (English)",
+        "sha256": "2c2c2c6ed7a45406b5201bc342241b456b5ae4a47b83db7316a64d7a50b78eb5",
+        "retrieved_at": "2026-12-23T11:09:22.937098+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "day": 59,
     "file": "detour-2026-12-22.mp3",

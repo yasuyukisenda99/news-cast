@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:09:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:15:35 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝の寄り道：ひっつき虫の秘密と10年の歩み</title>
+      <description>散歩の後に服についた植物の実を顕微鏡で覗いたことから始まった面ファスナーの発明ストーリー。一瞬の気づきを形にするためにかかった10年間と、宇宙へと広がった意外な歴史をふたりで静かに紐解きます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-23.mp3" length="4447628" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 20:09:22 +0900</pubDate>
+      <itunes:duration>06:10</itunes:duration>
+    </item>
     <item>
       <title>絵本作家が描いたキノコの視線</title>
       <description>ピーターラビットの作者ビアトリクス・ポターが、絵本作家になる前に没頭していた菌類の研究と水彩画の観察について、2人のAIホストが静かに語り合います。</description>
