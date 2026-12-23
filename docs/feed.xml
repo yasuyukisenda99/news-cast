@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:53:35 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026年12月23日（Wed）エージェント間連携の胎動と経済性の現実解</title>
+      <description>Metaの自律型エージェント「Muse」をめぐる独禁法の火種や、エージェント構築の実コストを浮き彫りにした最新動向から、AIが社会インフラ化する中での経済性とプラットフォーム覇権を読み解きます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-23.mp3" length="6766604" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-23.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 10:52:10 +0900</pubDate>
+      <itunes:duration>09:23</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便（2026年12月22日 Tue）</title>
       <description>マイクロソフトのナデラCEOによるAI開発批判やOpenAIのセキュリティ制限緩和、自律エージェントの安全性を巡る議論と、急速に変化する検索最適化GEOの動向を読み解きます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-09.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 15:15:24 +0900</pubDate>
       <itunes:duration>08:16</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年12月08日（Tue）――GEOブームの現在地とエージェント連携の胎動</title>
-      <description>Search Engine LandによるGEO効果減退の検証と広告業界の動きを深掘り。DoorDashのAI連携やSunoのラベル新基準も解説します。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-08.mp3" length="5931692" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-08.mp3</guid>
-      <pubDate>Tue, 08 Dec 2026 16:25:10 +0900</pubDate>
-      <itunes:duration>08:14</itunes:duration>
     </item>
   </channel>
 </rss>
