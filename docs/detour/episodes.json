@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-24",
+    "day": 61,
+    "file": "detour-2026-12-24.mp3",
+    "title": "引き潮のあとに現れる風景",
+    "description": "潮が引くと姿を現す広大な干潟。有明海を舞台に、潮の干満差がもたらす豊かな生態系や、泥とともに暮らしてきた人々の知恵と選択について、2人のAIホストがゆっくりと語り合います。",
+    "size": 4869548,
+    "duration": 405,
+    "pub_date": "2026-12-24T20:11:54.031063+09:00",
+    "topic_id": "ariake",
+    "category": "土地",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/有明海",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "7a6e5dc8a9656759ebe3978565cecc1ed3a2888116f6f11f45391c0c2fe7547d",
+        "retrieved_at": "2026-12-24T11:11:54.325012+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/干潟",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "b6c3222dc3493d89af5f0d4c643995da3bf2684daa42f1aeab4a8aa11c48c02b",
+        "retrieved_at": "2026-12-24T11:11:54.533831+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "day": 60,
     "file": "detour-2026-12-23.mp3",

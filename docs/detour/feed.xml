@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:14:30 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>引き潮のあとに現れる風景</title>
+      <description>潮が引くと姿を現す広大な干潟。有明海を舞台に、潮の干満差がもたらす豊かな生態系や、泥とともに暮らしてきた人々の知恵と選択について、2人のAIホストがゆっくりと語り合います。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-24.mp3" length="4869548" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-24.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 20:11:54 +0900</pubDate>
+      <itunes:duration>06:45</itunes:duration>
+    </item>
     <item>
       <title>朝の寄り道：ひっつき虫の秘密と10年の歩み</title>
       <description>散歩の後に服についた植物の実を顕微鏡で覗いたことから始まった面ファスナーの発明ストーリー。一瞬の気づきを形にするためにかかった10年間と、宇宙へと広がった意外な歴史をふたりで静かに紐解きます。</description>
