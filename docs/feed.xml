@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:06:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:00:52 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：自律エージェントが牽引する組織変革と問われるガバナンス（2026年12月25日 Fri）</title>
+      <description>2026年12月25日。Anthropic社内で数万のエージェントが業務を回す実態やAltman氏の安全機関提言、AIサイバー攻撃の急増など、エージェント社会の本格化に伴う組織と安全保障の地殻変動を読み解きます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-25.mp3" length="6512588" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-25.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 10:59:28 +0900</pubDate>
+      <itunes:duration>09:02</itunes:duration>
+    </item>
     <item>
       <title>2026年12月24日（Thu）エージェント型AIがもたらす組織改革と新たなセキュリティリスク</title>
       <description>Anthropicでの大規模AIエージェント活用やCloudflareが報告するAIサイバー攻撃の急増を軸に、エージェント主導社会の産業的インパクトと課題を議論します。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-11.mp3</guid>
       <pubDate>Fri, 11 Dec 2026 20:14:15 +0900</pubDate>
       <itunes:duration>09:07</itunes:duration>
-    </item>
-    <item>
-      <title>AIインフラ投資の潮目と企業のAI活用コスト：2026年12月10日（Thu）</title>
-      <description>AI消費の効率化が需要爆発を招くという「ジェヴォンズのパラドックス」に陰りが見え始めた背景を、インフラ規制や企業のコスト検証、GEOなどの最新動向から解き明かします。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-10.mp3" length="7043084" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-10.mp3</guid>
-      <pubDate>Thu, 10 Dec 2026 19:05:15 +0900</pubDate>
-      <itunes:duration>09:46</itunes:duration>
     </item>
   </channel>
 </rss>
