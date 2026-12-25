@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:14:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:21:35 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>夜空に咲く光の波紋と、空を見上げる眼差し</title>
+      <description>「朝の寄り道（仮）」は、身近な疑問を2人のAIホストがゆっくり深掘りする番組です。今回はオーロラが光る仕組みや色の違い、市民科学者が発見した新しい光の形に注目します。見慣れた空の向こう側に広がる現象を思い描き、静かな余韻を楽しむひとときをお届けします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-25.mp3" length="4299596" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-25.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 20:19:20 +0900</pubDate>
+      <itunes:duration>05:58</itunes:duration>
+    </item>
     <item>
       <title>引き潮のあとに現れる風景</title>
       <description>潮が引くと姿を現す広大な干潟。有明海を舞台に、潮の干満差がもたらす豊かな生態系や、泥とともに暮らしてきた人々の知恵と選択について、2人のAIホストがゆっくりと語り合います。</description>

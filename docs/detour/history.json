@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-25",
+    "topic_id": "aurora",
+    "category": "自然",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Aurora",
+        "publisher": "Wikipedia (English)",
+        "sha256": "df85638724cdf8477e25042db33c312499cd4a4b8031a63ad2bb076aa6b4acab",
+        "retrieved_at": "2026-12-25T11:19:20.629550+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Magnetosphere",
+        "publisher": "Wikipedia (English)",
+        "sha256": "fda0e4aae9c5c284699e99a70a2b12bde26493f0b154dc33b6a27971389fe3a1",
+        "retrieved_at": "2026-12-25T11:19:20.699973+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "topic_id": "ariake",
     "category": "土地",

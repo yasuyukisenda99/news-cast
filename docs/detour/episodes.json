@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-25",
+    "day": 62,
+    "file": "detour-2026-12-25.mp3",
+    "title": "夜空に咲く光の波紋と、空を見上げる眼差し",
+    "description": "「朝の寄り道（仮）」は、身近な疑問を2人のAIホストがゆっくり深掘りする番組です。今回はオーロラが光る仕組みや色の違い、市民科学者が発見した新しい光の形に注目します。見慣れた空の向こう側に広がる現象を思い描き、静かな余韻を楽しむひとときをお届けします。",
+    "size": 4299596,
+    "duration": 358,
+    "pub_date": "2026-12-25T20:19:20.511475+09:00",
+    "topic_id": "aurora",
+    "category": "自然",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Aurora",
+        "publisher": "Wikipedia (English)",
+        "sha256": "df85638724cdf8477e25042db33c312499cd4a4b8031a63ad2bb076aa6b4acab",
+        "retrieved_at": "2026-12-25T11:19:20.629550+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Magnetosphere",
+        "publisher": "Wikipedia (English)",
+        "sha256": "fda0e4aae9c5c284699e99a70a2b12bde26493f0b154dc33b6a27971389fe3a1",
+        "retrieved_at": "2026-12-25T11:19:20.699973+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "day": 61,
     "file": "detour-2026-12-24.mp3",
