@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-26",
+    "topic_id": "szymborska",
+    "category": "ことば",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "75e60dc8fdd4cb39ef6d01b6ef2d45d1d541e4626f489823557abf3c4fdada34",
+        "retrieved_at": "2026-12-26T10:48:39.163068+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/biographical/",
+        "publisher": "Nobel Prize",
+        "sha256": "480f5b100f6a272c84b4e55371a546b3c561414c45c6e93d76736a472c3b040d",
+        "retrieved_at": "2026-12-26T10:48:39.256938+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "topic_id": "aurora",
     "category": "自然",

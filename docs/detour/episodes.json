@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-26",
+    "day": 63,
+    "file": "detour-2026-12-26.mp3",
+    "title": "見慣れた日常を詩の目で眺める",
+    "description": "朝の7分間、AIホストのリサとケンタがノーベル文学賞を受賞したポーランドの詩人シンボルスカの生涯や作品スタイルを語り合います。当たり前の日常や言葉を新しい視点で見つめ直す、心地よい余韻をお届けします。",
+    "size": 4213772,
+    "duration": 351,
+    "pub_date": "2026-12-26T19:48:39.052845+09:00",
+    "topic_id": "szymborska",
+    "category": "ことば",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "75e60dc8fdd4cb39ef6d01b6ef2d45d1d541e4626f489823557abf3c4fdada34",
+        "retrieved_at": "2026-12-26T10:48:39.163068+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/biographical/",
+        "publisher": "Nobel Prize",
+        "sha256": "480f5b100f6a272c84b4e55371a546b3c561414c45c6e93d76736a472c3b040d",
+        "retrieved_at": "2026-12-26T10:48:39.256938+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "day": 62,
     "file": "detour-2026-12-25.mp3",
