@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:00:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:59:50 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026年12月26日（Sat）AI開発の加速が生む「ペース・クイッティング」と次世代検索GEOの胎動</title>
+      <description>2026年末を迎え、安全性を危惧して離職するAI研究者の「ペース・クイッティング現象」を技術と雇用の両面から分析。さらにSEOからGEO（生成エンジン最適化）へとシフトするマーケティング現場の最新動向を議論します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-26.mp3" length="6184268" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-26.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 10:58:29 +0900</pubDate>
+      <itunes:duration>08:35</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：自律エージェントが牽引する組織変革と問われるガバナンス（2026年12月25日 Fri）</title>
       <description>2026年12月25日。Anthropic社内で数万のエージェントが業務を回す実態やAltman氏の安全機関提言、AIサイバー攻撃の急増など、エージェント社会の本格化に伴う組織と安全保障の地殻変動を読み解きます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-12.mp3</guid>
       <pubDate>Sat, 12 Dec 2026 21:14:50 +0900</pubDate>
       <itunes:duration>08:51</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便 2026年12月11日（Fri）: プラットフォーマーのエージェント包囲網と激変する業務基盤</title>
-      <description>2026年12月11日のニュースから、MetaのビジネスAI「Muse」の外部SaaS連携拡大とメッセージング基盤でのエージェント排除の動き、さらにNvidiaの地政学規制とGoogle社内の開発速度を巡る波紋を深掘りします。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-11.mp3" length="6574220" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-11.mp3</guid>
-      <pubDate>Fri, 11 Dec 2026 20:14:15 +0900</pubDate>
-      <itunes:duration>09:07</itunes:duration>
     </item>
   </channel>
 </rss>
