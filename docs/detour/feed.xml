@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:56:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:45:41 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>コンセントの向こう側にある『交流』という選択</title>
+      <description>毎朝の小さな疑問から深掘りする7分間。今回は、現代の私たちが使っている「交流」電気の背景にあった19世紀末の電流戦争や、発明家ニコラ・テスラたちの選択について対話します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-27.mp3" length="4288364" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-27.mp3</guid>
+      <pubDate>Sun, 27 Dec 2026 20:41:35 +0900</pubDate>
+      <itunes:duration>05:57</itunes:duration>
+    </item>
     <item>
       <title>見慣れた日常を詩の目で眺める</title>
       <description>朝の7分間、AIホストのリサとケンタがノーベル文学賞を受賞したポーランドの詩人シンボルスカの生涯や作品スタイルを語り合います。当たり前の日常や言葉を新しい視点で見つめ直す、心地よい余韻をお届けします。</description>

@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-27",
+    "topic_id": "tesla",
+    "category": "人物",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+        "publisher": "Wikipedia (English)",
+        "sha256": "e2634ca9146a913dce413fc21849dcd50adb61a2f35d58955b173a4e7ce383de",
+        "retrieved_at": "2026-12-27T11:41:35.395051+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/War_of_the_currents",
+        "publisher": "Wikipedia (English)",
+        "sha256": "ee23d487805833e8f830e7390851612aee803b4dc4849006a4771f1995463b76",
+        "retrieved_at": "2026-12-27T11:41:35.503153+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "topic_id": "szymborska",
     "category": "ことば",

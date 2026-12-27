@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-27",
+    "day": 64,
+    "file": "detour-2026-12-27.mp3",
+    "title": "コンセントの向こう側にある『交流』という選択",
+    "description": "毎朝の小さな疑問から深掘りする7分間。今回は、現代の私たちが使っている「交流」電気の背景にあった19世紀末の電流戦争や、発明家ニコラ・テスラたちの選択について対話します。",
+    "size": 4288364,
+    "duration": 357,
+    "pub_date": "2026-12-27T20:41:35.260093+09:00",
+    "topic_id": "tesla",
+    "category": "人物",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+        "publisher": "Wikipedia (English)",
+        "sha256": "e2634ca9146a913dce413fc21849dcd50adb61a2f35d58955b173a4e7ce383de",
+        "retrieved_at": "2026-12-27T11:41:35.395051+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/War_of_the_currents",
+        "publisher": "Wikipedia (English)",
+        "sha256": "ee23d487805833e8f830e7390851612aee803b4dc4849006a4771f1995463b76",
+        "retrieved_at": "2026-12-27T11:41:35.503153+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "day": 63,
     "file": "detour-2026-12-26.mp3",
