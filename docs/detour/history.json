@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-28",
+    "topic_id": "postit",
+    "category": "ものづくり",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Post-it_Note",
+        "publisher": "Wikipedia (English)",
+        "sha256": "d96788d57edc70c15423fa3b9a781be344c253ded8eb07d65ecf368c4e534b91",
+        "retrieved_at": "2026-12-28T12:47:26.590694+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adhesive",
+        "publisher": "Wikipedia (English)",
+        "sha256": "889dec878c119b0246f117b5c85cec5a33ddf24442e6d474f334facd587183f8",
+        "retrieved_at": "2026-12-28T12:47:26.707503+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "topic_id": "tesla",
     "category": "人物",
