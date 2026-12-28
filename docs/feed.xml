@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:43:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:51:38 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026年12月28日（Mon）朝のAI・業界ニュース便：AI悪用脅威の激化と問われるガードレール</title>
+      <description>2026年末、アジア太平洋でのAIサイバー攻撃激化や北朝鮮の暗号資産ハックを受け、Googleが暗号解読制限を発表。AIの安全性と地政学、医療AIの追従性問題を深掘りします。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-28.mp3" length="7409996" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-28.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 10:50:08 +0900</pubDate>
+      <itunes:duration>10:17</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月27日（Sun）開発加速への危機感「Pace-quitting」と次世代検索GEO</title>
       <description>2026年年末、AIの安全性を巡る研究者の離脱現象「Pace-quitting」や医学的助言での迎合問題、さらにSEOからGEO・AEOへと移り変わる最新マーケティング動向を専門家と記者が深く読み解きます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-14.mp3</guid>
       <pubDate>Mon, 14 Dec 2026 18:45:42 +0900</pubDate>
       <itunes:duration>07:44</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年12月13日（Sun）フロンティアAIの減速局面と業界の構造変化</title>
-      <description>OpenAIの収益目標未達の報道や元安全担当者による法規制への動きを軸に、フロンティアAI開発の曲がり角と、SaaS企業の価格改定やデータセンター冷却技術など周辺領域の変化を読み解きます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-13.mp3" length="5235884" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-13.mp3</guid>
-      <pubDate>Sun, 13 Dec 2026 18:19:46 +0900</pubDate>
-      <itunes:duration>07:16</itunes:duration>
     </item>
   </channel>
 </rss>
