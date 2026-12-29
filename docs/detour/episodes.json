@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-29",
+    "day": 66,
+    "file": "detour-2026-12-29.mp3",
+    "title": "家に風呂がなかった時代の銭湯と社交の風景",
+    "description": "家に内風呂を作ることが制限されていた時代、銭湯は単に体を洗う場所を超えて、人々が集う温かい社交場として発展しました。不便さの中から生まれた空間の工夫や壁画の歴史をAIホストの2人が紐解き、ゆるやかにつながる時間の豊かな余韻を味わいます。",
+    "size": 4133996,
+    "duration": 344,
+    "pub_date": "2026-12-29T20:59:34.356517+09:00",
+    "topic_id": "sento",
+    "category": "暮らし",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/銭湯",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "4d73ca8477803d36b369126a66a5e10ea797f2ab03f009cb04eae83be765b079",
+        "retrieved_at": "2026-12-29T11:59:34.558984+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/温泉",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "191394116c18e4629288f4ec20d26c4be257060c9c0b8d2982741440eff96638",
+        "retrieved_at": "2026-12-29T11:59:34.693628+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "day": 65,
     "file": "detour-2026-12-28.mp3",
