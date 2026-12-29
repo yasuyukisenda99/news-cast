@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:51:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:09:19 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：2026年12月29日（Tue）SaaSを揺るがす「新規顧客激減」とGEOシフト</title>
+      <description>2026年12月29日号。生成AIの普及がSaaSの新規顧客獲得モデルを揺るがす現象を深掘り。HubSpotのAEO参入や検索パラダイムの激変、さらに2027年に向けたスタートアップの生存戦略とセキュリティリスクの台頭を議論します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-29.mp3" length="6430796" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-29.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 13:08:01 +0900</pubDate>
+      <itunes:duration>08:55</itunes:duration>
+    </item>
     <item>
       <title>2026年12月28日（Mon）朝のAI・業界ニュース便：AI悪用脅威の激化と問われるガードレール</title>
       <description>2026年末、アジア太平洋でのAIサイバー攻撃激化や北朝鮮の暗号資産ハックを受け、Googleが暗号解読制限を発表。AIの安全性と地政学、医療AIの追従性問題を深掘りします。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-16.mp3</guid>
       <pubDate>Wed, 16 Dec 2026 18:40:26 +0900</pubDate>
       <itunes:duration>07:52</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便 - 2026年12月14日（Mon）：AI開発の成長減速と安全性規制の分岐点</title>
-      <description>OpenAIの売上減速報道と元安全担当者による法制化の働きかけを軸に、フロンティアAI開発の収益性と安全性のせめぎ合い、さらにGEOなど検索市場の構造変化を掘り下げます。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-14.mp3" length="5574284" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-14.mp3</guid>
-      <pubDate>Mon, 14 Dec 2026 18:45:42 +0900</pubDate>
-      <itunes:duration>07:44</itunes:duration>
     </item>
   </channel>
 </rss>
