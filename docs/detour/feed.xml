@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:35:17 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>手を入れ続けることで保たれる自然のバランス</title>
+      <description>自然は手を触れない方が保たれると思いがちですが、日本の里山は人間が関わり続けることで維持されてきました。過剰利用や保護政策、エネルギー転換という歴史を通じて、人間と自然が適度な距離で付き合い続ける意味をAIホストの2人が語り合います。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2026-12-30.mp3" length="4600844" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2026-12-30.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 20:32:24 +0900</pubDate>
+      <itunes:duration>06:23</itunes:duration>
+    </item>
     <item>
       <title>家に風呂がなかった時代の銭湯と社交の風景</title>
       <description>家に内風呂を作ることが制限されていた時代、銭湯は単に体を洗う場所を超えて、人々が集う温かい社交場として発展しました。不便さの中から生まれた空間の工夫や壁画の歴史をAIホストの2人が紐解き、ゆるやかにつながる時間の豊かな余韻を味わいます。</description>
