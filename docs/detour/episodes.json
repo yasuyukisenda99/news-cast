@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-31",
+    "day": 68,
+    "file": "detour-2026-12-31.mp3",
+    "title": "言葉を別の世界へ運ぶとき",
+    "description": "ベンガル語の詩を自ら英語へ訳し直し、世界へ届けた詩人タゴール。彼の英語版詩集は単なる直訳ではなく、複数の詩を再選出・編み直したものでした。言葉を別の世界へ渡すとき、姿を変えながら想いを運ぶ営みについて、AIホストの2人が静かに語り合います。",
+    "size": 3765644,
+    "duration": 313,
+    "pub_date": "2026-12-31T20:55:12.570827+09:00",
+    "topic_id": "tagore",
+    "category": "ことば",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/",
+        "publisher": "Nobel Prize",
+        "sha256": "35430f49bc43fbcc77e867dda1d0c619fd33ab8ab2010693586ba98d37e48979",
+        "retrieved_at": "2026-12-31T11:55:12.718391+00:00"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/",
+        "publisher": "Nobel Prize（本人の回想を含む）",
+        "sha256": "4eb8610abb4a4ff0087210bc1836f440bacd4ad5e51d0de96e9a1e0ac52e693a",
+        "retrieved_at": "2026-12-31T11:55:12.805667+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "day": 67,
     "file": "detour-2026-12-30.mp3",
