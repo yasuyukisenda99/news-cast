@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:09:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:21:51 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>朝のAI・業界ニュース便：2027年01月01日（Fri）検索から生成エンジン最適化『GEO』への地殻変動</title>
+      <description>2027年の幕開け。従来のSEOから生成AI時代のGEO・AEOへの大転換と現場の負担、さらにAIが導き出す奇妙な数学的アプローチや失敗プロジェクトの教訓から、過熱するAI産業の現在地を読み解きます。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2027-01-01.mp3" length="6049196" type="audio/mpeg"/>
+      <guid isPermaLink="false">2027-01-01.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 11:20:34 +0900</pubDate>
+      <itunes:duration>08:24</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2026年12月31日（Thu）「安価な推論と巨額な開発、2027年のAI産業構造」</title>
       <description>大晦日の放送では、2027年に向けたAI開発の二極化予測とGEO市場の地殻変動を深掘り。XPengのヒューマノイドロボット戦略やMetaの内部動向も交え、研究とビジネスの両面から議論します。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-19.mp3</guid>
       <pubDate>Sat, 19 Dec 2026 09:57:54 +0900</pubDate>
       <itunes:duration>07:54</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年12月18日（Fri）半導体「遠隔文鎮化」構想とAI地政学の最前線</title>
-      <description>米商務省による輸出規制チップの遠隔無効化構想とNvidiaを巡る議論を深掘り。欧州Mistralの対抗策や中国でのAI推薦グレーマーケットなど、技術と地政学の交差点に迫ります。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-18.mp3" length="6516044" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-18.mp3</guid>
-      <pubDate>Fri, 18 Dec 2026 10:05:14 +0900</pubDate>
-      <itunes:duration>09:02</itunes:duration>
     </item>
   </channel>
 </rss>
