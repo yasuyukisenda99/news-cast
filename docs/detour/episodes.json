@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027-01-01",
+    "day": 69,
+    "file": "detour-2027-01-01.mp3",
+    "title": "島をなぞる温かい水と、無数の名前",
+    "description": "日本列島に沿って流れる巨大な暖流「黒潮」。その透明ゆえの黒さや、かつて人々が暮らしや場所ごとに与えた多様な呼び名から、自然と人間の視点の重なりを味わうトークです。",
+    "size": 3884876,
+    "duration": 323,
+    "pub_date": "2027-01-01T21:09:21.996780+09:00",
+    "topic_id": "kuroshio",
+    "category": "自然",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://ja.wikipedia.org/wiki/黒潮",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "9ad669edddc5eabc735e978a110218ac079c7a54a3efd4fa021131f96f4b7d38",
+        "retrieved_at": "2027-01-01T12:09:22.187226+00:00"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/海流",
+        "publisher": "Wikipedia 日本語版",
+        "sha256": "e129c465a77f1c21ac02a7187f769953f3c3688d994e63ccfa44e80c987d215e",
+        "retrieved_at": "2027-01-01T12:09:22.258552+00:00"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "day": 68,
     "file": "detour-2026-12-31.mp3",

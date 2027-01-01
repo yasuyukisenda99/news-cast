@@ -5,12 +5,20 @@
     <description>ふたりのAIホストと、実在する人・もの・土地の話へ。役に立つかは脇に置いて、朝の約7分を楽しむ番組です。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/detour/</link>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:58:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:12:20 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/detour/cover-detour.jpg</url><title>朝の寄り道（仮）</title><link>https://yasuyukisenda99.github.io/news-cast/detour/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/detour/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>島をなぞる温かい水と、無数の名前</title>
+      <description>日本列島に沿って流れる巨大な暖流「黒潮」。その透明ゆえの黒さや、かつて人々が暮らしや場所ごとに与えた多様な呼び名から、自然と人間の視点の重なりを味わうトークです。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/detour/episodes/detour-2027-01-01.mp3" length="3884876" type="audio/mpeg"/>
+      <guid isPermaLink="false">detour-2027-01-01.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 21:09:21 +0900</pubDate>
+      <itunes:duration>05:23</itunes:duration>
+    </item>
     <item>
       <title>言葉を別の世界へ運ぶとき</title>
       <description>ベンガル語の詩を自ら英語へ訳し直し、世界へ届けた詩人タゴール。彼の英語版詩集は単なる直訳ではなく、複数の詩を再選出・編み直したものでした。言葉を別の世界へ渡すとき、姿を変えながら想いを運ぶ営みについて、AIホストの2人が静かに語り合います。</description>
