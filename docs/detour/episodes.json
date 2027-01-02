@@ -1,5 +1,32 @@
 [
   {
+    "date": "2027-01-02",
+    "day": 70,
+    "file": "detour-2027-01-02.mp3",
+    "title": "葉っぱの裏の小さな物語と、あるイラストレーターの決断",
+    "description": "17世紀のヨーロッパで、イモムシの観察と描画に一生を捧げたマリア・ジビラ・メーリアン。自らの絵画を売って南米スリナムへと渡った彼女の選択と、生命のつながりを見つめた眼差しについて、2人のAIホストが静かに語り合います。",
+    "size": 3657356,
+    "duration": 304,
+    "pub_date": "2027-01-02T20:05:04.218936+09:00",
+    "topic_id": "merian",
+    "category": "人物",
+    "experiment_start": "2026-10-25",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Maria_Sibylla_Merian",
+        "publisher": "Wikipedia (English)",
+        "sha256": "58a39d09b3958122c52be59883192376a339c69376e3a1497e413238b8b968af",
+        "retrieved_at": "2027-01-02T11:05:04.505001+00:00"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Metamorphosis",
+        "publisher": "Wikipedia (English)",
+        "sha256": "b6cfdaef10797cfd33a53ba24f5b76b24ec2d2de34103b3ef08f4c792b1ea348",
+        "retrieved_at": "2027-01-02T11:05:04.608525+00:00"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "day": 69,
     "file": "detour-2027-01-01.mp3",
