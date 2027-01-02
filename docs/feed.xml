@@ -5,12 +5,20 @@
     <description>AI・HubSpot・デジタルマーケティングから電子部品・産業機器まで、仕事に役立つ最新ニュースをAIホスト2人が毎朝コンパクトにお届けします。</description>
     <link>https://yasuyukisenda99.github.io/news-cast/</link>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:21:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:22:58 +0000</lastBuildDate>
     <itunes:author>news-cast bot</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://yasuyukisenda99.github.io/news-cast/cover-news.jpg"/>
     <image><url>https://yasuyukisenda99.github.io/news-cast/cover-news.jpg</url><title>朝のAI・業界ニュース便</title><link>https://yasuyukisenda99.github.io/news-cast/</link></image>
     <atom:link href="https://yasuyukisenda99.github.io/news-cast/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2027年01月02日（Sat）AI検索の覇権争い：AEO・GEOの産業化とポイズニングの影</title>
+      <description>2027年新春、検索の主戦場となったAEOやGEOを巡る動向を深掘り。企業とAIモデルをつなぐ『マシン・リレーションズ』の台頭と、検索汚染を招くGEOポイズニングの技術的リスク、さらに市場の淘汰が進むAI業界の現実を議論します。</description>
+      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2027-01-02.mp3" length="6713900" type="audio/mpeg"/>
+      <guid isPermaLink="false">2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 11:21:30 +0900</pubDate>
+      <itunes:duration>09:19</itunes:duration>
+    </item>
     <item>
       <title>朝のAI・業界ニュース便：2027年01月01日（Fri）検索から生成エンジン最適化『GEO』への地殻変動</title>
       <description>2027年の幕開け。従来のSEOから生成AI時代のGEO・AEOへの大転換と現場の負担、さらにAIが導き出す奇妙な数学的アプローチや失敗プロジェクトの教訓から、過熱するAI産業の現在地を読み解きます。</description>
@@ -114,14 +122,6 @@
       <guid isPermaLink="false">2026-12-20.mp3</guid>
       <pubDate>Sun, 20 Dec 2026 09:15:15 +0900</pubDate>
       <itunes:duration>08:04</itunes:duration>
-    </item>
-    <item>
-      <title>朝のAI・業界ニュース便：2026年12月19日（Sat）—加速する資本の期待と安全な開発ペースの狭間で</title>
-      <description>Anthropicが直面する安全性重視の開発ペースとウォール街の成長期待の乖離を深掘り。Thinking MachinesのリアルタイムモデルやOpenAIの新機能、エージェント運用コストの現実まで議論します。</description>
-      <enclosure url="https://yasuyukisenda99.github.io/news-cast/episodes/2026-12-19.mp3" length="5701004" type="audio/mpeg"/>
-      <guid isPermaLink="false">2026-12-19.mp3</guid>
-      <pubDate>Sat, 19 Dec 2026 09:57:54 +0900</pubDate>
-      <itunes:duration>07:54</itunes:duration>
     </item>
   </channel>
 </rss>
